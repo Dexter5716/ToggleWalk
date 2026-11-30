@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ToggleWalk.vcxproj" Id="4fc15a63-0c9c-4fa0-ad00-1035654b6815" />
+</Solution>
