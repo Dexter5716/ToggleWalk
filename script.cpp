@@ -16,14 +16,14 @@ void ScriptMain() {
 
 	while (true) {
 		Ped ped = PLAYER::PLAYER_PED_ID();
-		if (PED::IS_PED_IN_ANY_VEHICLE(ped, true)) {
-			wasDown = false;
-			wasRunningAtPress = false;
-			scriptWait(0);
-			continue;
-		}
 		bool down = CONTROLS::IS_CONTROL_PRESSED(0, INPUT_SPRINT);
 
+		if (PED::IS_PED_IN_ANY_VEHICLE(ped, true)) {
+			wasDown = down;
+			scriptWait(0);
+			continue;
+		}	
+		
 		if (down && !wasDown) {
 			pressTime = GetTickCount64();
 			wasRunningAtPress = AI::IS_PED_RUNNING(ped) || AI::IS_PED_SPRINTING(ped);
