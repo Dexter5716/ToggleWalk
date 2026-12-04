@@ -5,7 +5,7 @@ This mod lets your press your sprint keybind to stop sprinting so that you don't
 ## Requirements
 
 - Red Dead Redemption 2
-- [Script Hook RDR2](https://www.dev-c.com/rdr2/scripthookrdr2/) (or [Script Hook RDR2 V2] (https://www.nexusmods.com/reddeadredemption2/mods/1472)) and an ASI loader
+- [Script Hook RDR2](https://www.dev-c.com/rdr2/scripthookrdr2/) (or [Script Hook RDR2 V2](https://www.nexusmods.com/reddeadredemption2/mods/1472)) and an ASI loader
 
 ## Installation
 
